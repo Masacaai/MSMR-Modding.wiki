@@ -24,6 +24,7 @@ Raw, regenerable dumps (types, enums, events, messages, component types, script 
 | Disabling web moves; after-images and decoys (Echoes of Time, Disable Webs) | [web-moves-and-afterimages](Web-moves-and-afterimages) |
 | Inventory, perks, suit powers and mods | [inventory-and-perks](Inventory-and-perks) |
 | UI: Scaleform movies, the HUD, pause menu, Settings tabs, panels and what each accepts | [ui](UI), [ui-recordings](UI-recordings) |
+| Restyling the interface with asset packages: movies, fonts, maps, icons, world markers, the activity circle | [hud-assets](Hud-assets) |
 | Time, camera, input (every device, the action layer) | [camera-time-and-input](Camera-time-and-input) |
 | Lighting modes, atmospheres, sky, sun, fog, weather (Manhattan Skies) | [lighting-and-atmosphere](Lighting-and-atmosphere), [atmosphere-and-menu-recon-log](Atmosphere-and-menu-recon-log) |
 | Levels, zones, mission and checkpoint loading, the script-graph runtime, the crime director, chases | [world-and-levels](World-and-levels), [crime-director-chases-and-script-nodes](Crime-director-chases-and-script-nodes) |

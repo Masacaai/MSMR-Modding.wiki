@@ -13,6 +13,7 @@
 - [Miscellaneous recon: crime director, chases, script nodes, loader, hero death (static analysis, 2026-11-15)](Crime-director-chases-and-script-nodes)
 - [Entities, components, spawning](Entities-and-spawning)
 - [Hero abilities, gadgets, damage events and saving (static analysis, 2026-11-15)](Hero-abilities-gadgets-and-combat-events)
+- [HUD and interface assets: changing how the interface looks](Hud-assets)
 - [Inventory, suit powers and mods](Inventory-and-perks)
 - [Lighting, atmospheres and time of day](Lighting-and-atmosphere)
 - [Loading code and the game thread](Loading-and-game-thread)
