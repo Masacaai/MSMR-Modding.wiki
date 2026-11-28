@@ -32,6 +32,7 @@ Raw, regenerable dumps (types, enums, events, messages, component types, script 
 | The 2018 E3 start screen | [start-screen](Start-screen) |
 | The game's reflection tables (types, enums, events, messages) and the tool that reads them | [reflection-tables](Reflection-tables) |
 | Crashes and hangs seen so far, with their causes | [crashes](Crashes) |
+| Hero current state, mission system, time-scale channels, localization, nav queries, nodegraph format, engagement, districts, saves, the wheel's ActionScript (second static pass) | [systems-map](Systems-map) |
 | What is deliberately not known yet | [unknowns](Unknowns) |
 
 Pages named `*-recon-log` or `ui-recordings` keep the order the work happened in (parts, recordings); the topic pages are organized by system.

@@ -21,6 +21,7 @@
 - [M1 recon: game natives on Spider-Man.exe 4.0630.0.0](Natives-first-pass)
 - [Reflection tables: types, enums, events, component types](Reflection-tables)
 - [E3 2018 start screen recon: "Spidey on his phone, press X, jump off into the city" (2026-11-20)](Start-screen)
+- [Systems map: hero state, missions, time scale, localization, navigation, nodegraphs, audio names](Systems-map)
 - [UI hunt: the game's UI and how to drive it (started 2026-10-13)](UI-recordings)
 - [UI: Scaleform, the pause menu and mod tabs](UI)
 - [Things we deliberately don't know yet](Unknowns)
